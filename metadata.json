@@ -1,0 +1,8 @@
+{
+  "name": "Full-Stack Deployment Task",
+  "description": "A comprehensive React + Express + MongoDB Atlas full-stack application with JWT Authentication, responsive dashboard, and full task CRUD operations, prepared for production deployment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
